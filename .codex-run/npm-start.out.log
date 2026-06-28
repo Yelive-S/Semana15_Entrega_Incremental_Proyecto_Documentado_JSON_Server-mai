@@ -1,0 +1,4 @@
+
+> semana15-entrega-incremental-proyecto-documentado@1.0.0 start
+> concurrently "npm run db" "npm run dev"
+

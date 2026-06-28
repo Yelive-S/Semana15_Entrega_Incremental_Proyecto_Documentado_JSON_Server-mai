@@ -1,0 +1,152 @@
+{
+  "visitantes": [
+    {
+      "id": 1,
+      "nombre": "Ana Perez",
+      "correo": "ana@example.com",
+      "telefono": "3001234567",
+      "interes": "Productos agricolas",
+      "comentario": "Desea recibir informacion de la feria.",
+      "fechaRegistro": "2025-06-15T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos Gomez",
+      "correo": "carlos@example.com",
+      "telefono": "3119876543",
+      "interes": "Talleres",
+      "comentario": "Interesado en talleres de emprendimiento rural.",
+      "fechaRegistro": "2025-06-15T10:15:00.000Z"
+    },
+    {
+      "nombre": "yesica ruiz perez",
+      "correo": "yesica@gmail.com",
+      "telefono": "3113702148",
+      "interes": "Emprendimiento",
+      "comentario": "",
+      "fechaRegistro": "2026-06-16T18:57:24.173Z",
+      "id": 3
+    },
+    {
+      "nombre": "mallerli quintana correa",
+      "correo": "mallecorrea@gmail.com",
+      "telefono": "3046783399",
+      "interes": "Comunidad",
+      "comentario": "",
+      "fechaRegistro": "2026-06-16T18:58:35.643Z",
+      "id": 4
+    }
+  ],
+  "bitacora": [
+    {
+      "id": 1,
+      "fecha": "2025-06-15",
+      "tipo": "Formulario",
+      "esperado": "El formulario no debe guardar campos vacios.",
+      "obtenido": "Se mostraron alertas de validacion.",
+      "error": "Sin error critico.",
+      "correccion": "Se reviso la funcion validarVisitante().",
+      "estado": "corregido",
+      "prioridad": "media",
+      "evidencia": "evidencias/pruebas/formulario-validacion.png"
+    },
+    {
+      "id": 2,
+      "fecha": "2025-06-15",
+      "tipo": "Base de datos",
+      "esperado": "El registro debe guardarse en JSON Server.",
+      "obtenido": "El registro aparece en /visitantes.",
+      "error": "Sin error critico.",
+      "correccion": "Se verifico el endpoint http://localhost:3001/visitantes.",
+      "estado": "corregido",
+      "prioridad": "alta",
+      "evidencia": "evidencias/json-server/api-visitantes.png"
+    },
+    {
+      "fecha": "2026-06-16",
+      "tipo": "Base de datos",
+      "esperado": "Que los datos ingresados en el formulario se guardaran correctamente en JSON Server.",
+      "obtenido": "Los datos se guardaron correctamente y aparecen en el archivo db.json y en el endpoint correspondiente.",
+      "error": "Sin error critico.",
+      "correccion": "Se verifico que JSON Server estuviera activo y que el formulario enviara la informacion al endpoint correcto.",
+      "estado": "corregido",
+      "prioridad": "media",
+      "evidencia": "evidencias/pruebas/image.png",
+      "id": 3
+    }
+  ],
+  "checklist": [
+    {
+      "id": 1,
+      "requisito": "El proyecto ejecuta correctamente con npm run start.",
+      "cumple": true,
+      "evidencia": "si"
+    },
+    {
+      "id": 2,
+      "requisito": "La base de datos JSON Server responde en http://localhost:3001.",
+      "cumple": true,
+      "evidencia": "evidencias/json-server/image.png"
+    },
+    {
+      "id": 3,
+      "requisito": "El formulario valida campos obligatorios.",
+      "cumple": true,
+      "evidencia": "evidencias/pruebas/image.png"
+    },
+    {
+      "id": 4,
+      "requisito": "Los datos se guardan correctamente en db.json mediante la API.",
+      "cumple": true,
+      "evidencia": "evidencias/json-server/image-1.png"
+    },
+    {
+      "id": 5,
+      "requisito": "La bitacora registra pruebas, errores y correcciones.",
+      "cumple": false,
+      "evidencia": "evidencias/pruebas/image.png"
+    },
+    {
+      "id": 6,
+      "requisito": "El README_ENTREGA.md contiene documentacion tecnica completa.",
+      "cumple": false,
+      "evidencia": "README_ENTREGA.md"
+    },
+    {
+      "id": 7,
+      "requisito": "La consola del navegador no muestra errores criticos.",
+      "cumple": false,
+      "evidencia": "evidencias/consola/sin-errores.png"
+    },
+    {
+      "id": 8,
+      "requisito": "El diseno se adapta a vista movil.",
+      "cumple": false,
+      "evidencia": "evidencias/responsive/vista-movil.png"
+    },
+    {
+      "id": 9,
+      "requisito": "El guion de exposicion esta preparado.",
+      "cumple": false,
+      "evidencia": ""
+    },
+    {
+      "id": 10,
+      "requisito": "Las evidencias estan organizadas en las carpetas solicitadas.",
+      "cumple": false,
+      "evidencia": ""
+    }
+  ],
+  "exposicion": [
+    {
+      "id": 1,
+      "nombreProyecto": "Feria Rural Digital - Version documentada",
+      "objetivo": "Presentar una version funcional del proyecto, validada y documentada.",
+      "tecnologias": "HTML, CSS, JavaScript, Vite, Bootstrap, JSON Server, SweetAlert2 y Chart.js.",
+      "funcionalidades": "Registro de visitantes, bitacora tecnica, checklist de requisitos y dashboard de seguimiento.",
+      "pruebas": "Pruebas de formulario, base de datos, consola, responsive y checklist.",
+      "correcciones": "Completar segun las correcciones realizadas por el estudiante.",
+      "aprendizaje": "Completar con reflexion personal o del equipo."
+    }
+  ]
+}
